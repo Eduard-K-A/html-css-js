@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eduard Portfolio</title>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold me-auto" href="#about"
+          >Eduard King Anterola</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">My Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Me</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <!-- Section Label -->
+        <h2
+          class="d-flex flex-column flex-md-row align-items-md-center gap-3 mb-3"
+        >
+          <span class="text-left mb-4 fw-bold">About me</span>
+        </h2>
+
+        <div class="row align-items-center">
+          <!-- Profile Image -->
+          <div class="col-md-4 text-left mb-4">
+            <img
+              src="me.png"
+              alt="Me"
+              class="img-fluid rounded"
+              style="
+                border-radius: 10px;
+                width: 300px;
+                height: 300px;
+                object-fit: cover;
+              "
+            />
+          </div>
+
+          <!-- About Content (shifted up) -->
+          <div class="col-md-8" style="margin-top: -15px">
+            <h2 class="fw-bold mb-1 text-primary">Eduard King Anterola</h2>
+            <h5 class="text-muted mb-4">
+              Computer Science Student | Aspiring Software Engineer
+            </h5>
+
+            <p class="about-text lead">
+              I’m a 21-year-old Computer Science student from the Philippines
+              who loves turning ideas into real applications. I’m currently
+              learning front-end and back-end development using HTML, CSS,
+              JavaScript, and C++.
+            </p>
+            <p class="about-text">
+              Outside of coding, I enjoy gaming, working out, and experimenting
+              with tools that make life easier.
+            </p>
+
+            <!-- Skills -->
+            <h6 class="fw-bold mt-4">Skills</h6>
+            <ul class="list-inline">
+              <li class="list-inline-item badge px-3 py-2">HTML</li>
+              <li class="list-inline-item badge px-3 py-2">CSS</li>
+              <li class="list-inline-item badge px-3 py-2">JavaScript</li>
+              <li class="list-inline-item badge px-3 py-2">C++</li>
+              <li class="list-inline-item badge px-3 py-2">SQL</li>
+              <li class="list-inline-item badge px-3 py-2">Canva</li>
+            </ul>
+
+            <!-- Experience -->
+            <h6 class="fw-bold mt-4">Experiences / Projects</h6>
+            <ul class="ps-3 about-list">
+              <li>Vibe coded a TicTacToe mobile app</li>
+              <li>Developed a C++ To-Do List manager</li>
+              <li>Created a Macro AutoClicker in C++</li>
+            </ul>
+
+            <!-- Hobbies -->
+            <h6 class="fw-bold mt-4">Hobbies</h6>
+            <p class="about-text">
+              Gaming, fitness, and exploring new technologies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5">
+      <div class="container">
+        <h2 class="text-left mb-4 fw-bold" onclick="resetBackground()">
+          My Projects
+        </h2>
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow portfolio-item">
+              <img
+                src="app_icon.png"
+                class="card-img-top rounded img-fluid project-image"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title" onclick="changeBackground()">
+                  TicTacToe Mobile
+                </h5>
+                <p class="card-text">My First Mobile Application.</p>
+                <button
+                  class="btn btn-outline-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#project1Modal"
+                >
+                  More Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow portfolio-item">
+              <img
+                src="to_do_list.png"
+                class="card-img-top rounded img-fluid project-image"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title" onclick="changeBackground()">
+                  To-do List
+                </h5>
+                <p class="card-text">Console-based C++ To-Do List manager.</p>
+                <button
+                  class="btn btn-outline-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#project2Modal"
+                >
+                  More Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow portfolio-item">
+              <img
+                src="clicker.png"
+                class="card-img-top rounded img-fluid project-image"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title" onclick="changeBackground()">
+                  Macro AutoClicker
+                </h5>
+                <p class="card-text">Mimmics mouse clicks using C++.</p>
+                <button
+                  class="btn btn-outline-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#project3Modal"
+                >
+                  More Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 text-dark">
+      <div class="container">
+        <h2 class="text-left mb-4 fw-bold">Contact Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form
+              onsubmit="handleSubmit(event)"
+              class="bg-light p-4 rounded shadow text-dark"
+            >
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-success w-100">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals for Projects -->
+
+    <!-- Modals 1 -->
+    <div class="modal fade" id="project1Modal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">TicTacToe Mobile</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              My very first vibe coded mobile application using Flutter, Dart,
+              and Android SDK in which I still am trying to understand.
+            </p>
+            <p>
+              Developed a polished Tic Tac Toe application, transforming it from
+              a pure C++ console-based program into a modern Flutter and Dart
+              implementation. Enhanced the UI and AI logic, resolved bugs, and
+              customized the app icon resulting in a functional, visually
+              appealing product now packaged as an APK and ready for play.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modals 2 -->
+    <div class="modal fade" id="project2Modal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">To-Do List</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              I created this out of pure boredom just to test my skills after
+              learning the importance of OOP in programming.
+            </p>
+            <p>
+              Developed a console-based To-Do List program featuring full CRUD
+              functionality and an OOP-driven architecture, delivering an
+              organized and efficient task management experience directly from
+              the terminal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modals 3 -->
+    <div class="modal fade" id="project3Modal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Macro AutoClicker</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Inspired by my enjoyment of idle games and multitasking, instead
+              of using a traditional auto clicker, I developed my own software
+              which clicks on the game itself!
+            </p>
+            <p>
+              Developed a C++ macro auto-clicker program capable of automating
+              in-game clicks, featuring a user-controlled toggle for seamless
+              activation and deactivation during gameplay
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Copyright-->
+    <footer class="text-center py-4 bg-dark text-light">
+      <p class="mb-0">© Eduard King Anterola. All rights reserved.</p>
+    </footer>
+
+    <!--Go to top-->
+    <button
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+      class="btn btn-primary position-fixed bottom-0 end-0 m-4"
+    >
+      ↑
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
